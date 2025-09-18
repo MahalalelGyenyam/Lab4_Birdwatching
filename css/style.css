@@ -1,0 +1,154 @@
+
+body{
+    background: grey
+}
+
+
+.nav_menu {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    font-family: sans-serif;
+    color: black;
+    justify-content:space-evenly; /* space everything across screen */
+    align-items: center;
+
+}
+
+.nav_menu li {
+    flex: 1; /* make each item take equal width */
+    text-align: center;
+    background-color: lime;
+
+}
+
+.selected {
+    margin: 10px, 1px;
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Roboto Condensed';
+    color: black;
+
+}
+
+.nav_menu a {
+    margin: 10px, 1px;
+    display: block;
+    padding: 10px;
+    text-decoration: none;
+    font-family: 'Roboto Condensed';
+    color: black;
+
+}
+
+/* .title {
+    font-family: 'Cinzel Decorative';
+    text-align: center;
+    justify-content: space-between;
+    display: flex;
+} */
+
+.Header {
+    background: limegreen;
+    padding: 5px;
+    width: 99%;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between; /* pushes h1 left, logo right */
+  align-items: center;
+  margin-bottom: 10px; /* space between title and nav */
+}
+
+.title h1 {
+  font-family: 'Cinzel Decorative', serif;
+  text-shadow: 2px 2px 10px black;
+  margin: 0;
+  text-align: center;
+}
+
+.title img {
+  width: 50px;
+  height: auto;    /* keeps proportions */
+  object-fit: contain;
+}
+
+h2 {
+    font-family: 'Cinzel Decorative', serif;
+    text-align: center;
+    
+}
+
+/* Body Area */
+.body {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  width: 99%;
+  gap: 8px;
+  background: limegreen;   /* match bright green */
+  padding: 5px;
+  margin: 10px 0px;
+}
+
+.body_left p {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.body_right img {
+    max-width: 100%;
+    height: auto;
+    display:block;
+    margin-bottom: 5px;
+    
+}
+
+.fav_imgs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.body_right{
+    background: lime;
+    padding: 5px;
+
+}
+
+.body_left {
+    background: lime;
+    padding: 5px;
+    text-align: left;
+}
+
+/* Bottom Footer */
+.footer {
+    background: limegreen;
+    padding: 5px;
+    width: 99%;
+
+}
+
+.footer a {
+    text-decoration-color: blueviolet;
+
+}
+
+
+
+
+
+
+
+
+@font-face {
+  font-family: 'Cinzel Decorative';
+  font-style: normal;
+  font-weight: 700;
+  src: url(https://fonts.gstatic.com/s/cinzeldecorative/v19/daaHSScvJGqLYhG8nNt8KPPswUAPniZoadlKSTG7lQ.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
